@@ -13,7 +13,7 @@ def matrix_inverse(A: list) -> np.ndarray | None:
         div = aug_matrix[col][col]
         if div==0:
             return None
-        aug_matrix[col] = [x/div for x in aug_matrix[col]]
+        aug_matrix[col] = aug_matrix[col]/div
         for row in range(len(aug_matrix)):
             if row==col:
                 continue
